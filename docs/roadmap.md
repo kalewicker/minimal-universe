@@ -84,9 +84,12 @@ based on the fraction of the 50-event horizon completed, with companion reach
 and joint structural outcomes. Its bounds passed 10,000 synthetic checks.
 [R06j](../reports/r06j.md) implemented a synthetic adapter that validates the
 roster and orientation records, preserves known reach with missing structure,
-and computes exact weighted bounds by scheduler. Next is a separately registered
-scientific population and inference design review. Scientific adoption and
-endogenous generation remain unregistered and unlaunched.
+and computes exact weighted bounds by scheduler.
+[R06k](../reports/r06k.md) reviewed a prospective cyclic–acyclic comparison and
+specified persistence across ten subsequent rewrites. It found 12 degree-matched
+pair classes at five vertices and five edges. The full design exceeded its
+registered workload ceilings and closed at the static gate. A revised comparison
+requires a new population or budget registration.
 No shorter atlas or selected subgrammar is authorized as a repair. This is a design transition,
 not a finding that the one-edge rules failed a scientific effect test.
 

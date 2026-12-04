@@ -1,0 +1,82 @@
+{
+  "attempt_policy": "Exclusive output. Preserve errors and bound source. Verification uses the same static inputs.",
+  "empirical_outcome_scoring_authorized": false,
+  "graph_census": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "pins_sha256": {
+    "docs/r06d-assay.md": "bd4beb88c51e667fa32d3d43610384a0a9170fc37edffa55d70a2ff5b7c42848",
+    "docs/r06k-cyclic-seed-design.md": "0295920c1dd71332edf3bb40a0c550c126ca07cb8765f601fe5d2401090549c6",
+    "reports/r06e.json": "5326d203a47784405a21a39d929072fa2c2580073bbe49e1ecdee3b1491ec159",
+    "reports/r06g.json": "a3581902f9e9af39661eb26e588b95f27893ac8823210b3700cb5239d8ba4eed",
+    "reports/r06h.json": "73ace1ffc18617d7395e496574e947ab8056c75ede81409a0d8530ce673499b0",
+    "reports/r06j.json": "f7fad5135a538a48267e8ee71d5e54a611202b1905622cb94ce2ce5677c57b77",
+    "scripts/design_r06i.py": "9a7278255f44482c178e8a81ceb2fb6a5c9bbaa22d2439be05378a4e07a8234f",
+    "scripts/plan_r05d.py": "a02c910e5556a2db456e1d092839800d051b0da487506eb3c406e38d32f3c2ab",
+    "scripts/review_r06k.py": "59b4b869c1d00ed2bb0313a90e3a708b9efb12a980f0dd79725824ec8e3ca74b"
+  },
+  "prospective_panel": {
+    "edge_cap": 64,
+    "horizon": 50,
+    "latest_qualifying_birth": 40,
+    "lex_schedulers": [
+      "lex_first",
+      "lex_last"
+    ],
+    "match_cap": 4032,
+    "max_slots": 40000,
+    "max_successful_events": 2000000,
+    "meaningful_mean_increase": [
+      1,
+      20
+    ],
+    "node_cap": 64,
+    "persistence_events": 10,
+    "uniform_states": [
+      104729,
+      130363,
+      155921,
+      196613
+    ]
+  },
+  "protocol_id": "R06k-v1",
+  "rule_count": 969,
+  "scope": "Finite static seed and budget design for endogenous reciprocal patch persistence",
+  "static_wall_seconds": 120,
+  "world_transitions_authorized": false
+}
