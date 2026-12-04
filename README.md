@@ -3,11 +3,21 @@
 Bounded experiments in recursive rewriting, with explicit mathematical limits,
 reproducible checks, and a separation between structure and causal organization.
 
-The project has an **R00 mathematical audit**, **R01 reference kernels**,
-**R02 bounded measurement calibration**, and an independently audited
-**R03b descriptive discovery atlas**. This is not evidence of emergence,
-learning, life, or open-ended evolution. Holdout and downstream experiments
-remain unlaunched.
+The current milestone is **R06j**. The two-edge graph kernel and independent
+Python replay agreed on all 34,884 engineered intervention branches. Of these,
+7,214 exhausted their eligible matches before event 50. The terminal-outcome
+adapter now accounts for early stops and interrupted observations. Endogenous
+formation of persistent structures and their held-out predictive value remain
+open scientific questions. [Panel results](reports/r06g.md) ·
+[Terminal outcomes](reports/r06j.md)
+
+The next scientific design decision is the claim the parent population can
+support. Engineered reciprocal pairs support a question about how rewiring
+affects subsequent activity. Testing whether cyclic seeds generate persistent
+organization requires a prospective same-rule cyclic/acyclic comparison,
+growth controls and a structural persistence measure. The original 14
+engineering seeds supplied zero eligible intervention patches at time zero.
+[R06e admission review](reports/r06e.md) · [Roadmap](docs/roadmap.md)
 
 ## Run the audit
 
